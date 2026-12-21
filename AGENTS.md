@@ -1207,3 +1207,17 @@ The validation ensures code quality and catches errors before deployment, regard
 If git is available in your environment (through a `shell` tool, or other git-specific tools), you should utilize `git log` to understand project history. Use `git status` and `git diff` to check the status of your changes, and if you make a mistake use `git checkout` to restore files.
 
 When your changes are complete and validated, create a git commit with a descriptive message summarizing your changes.
+
+## Referral Resource Documentation Policy
+
+The canonical list of optional referral resources is maintained in `src/data/affiliateResources.ts`, with the public disclosure and editorial rules in `docs/REFERRAL-RESOURCES.md`.
+
+When writing or updating project documentation:
+
+- Check whether a listed service is genuinely relevant to the specific feature, guide, deployment, or integration.
+- Use only the relevant provider link. Do not paste the entire list into unrelated READMEs or protocol documentation.
+- Keep referral URLs intact and disclose the referral benefit near the links.
+- Where practical, provide a clean direct-provider URL next to the referral URL so readers can choose either path.
+- Keep wording neutral and optional. Never write "use my referral", imply a discount, or claim a formal partnership, sponsorship, endorsement, security audit, or guarantee without evidence.
+- Do not turn a referral service into a project dependency or present it as the only supported option.
+- When changing a referral URL, update the registry, `docs/REFERRAL-RESOURCES.md`, and the registry tests together.
