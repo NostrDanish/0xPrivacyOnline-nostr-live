@@ -14,7 +14,7 @@ describe('Resources directory', () => {
   it('renders the directory and all providers by default', () => {
     render(<Resources />);
     expect(screen.getByRole('heading', { name: /tools for the independent stack/i })).toBeInTheDocument();
-    expect(screen.getByText('16 services')).toBeInTheDocument();
+    expect(screen.getByText(/Showing 16 of 16 services/)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'RackNerd' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Nym VPN' })).toBeInTheDocument();
   });
