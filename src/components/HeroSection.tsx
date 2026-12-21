@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { MatrixRain } from '@/components/MatrixRain';
 import { Button } from '@/components/ui/button';
-import { Shield, ChevronDown, Lock, Eye, Zap } from 'lucide-react';
+import { Shield, ChevronDown, Lock, Zap } from 'lucide-react';
 
 interface HeroSectionProps {
   onNavigate?: (section: string) => void;
