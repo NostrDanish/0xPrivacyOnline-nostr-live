@@ -295,6 +295,7 @@ export default function Resources() {
                   {sectionResources.map((resource) => (
                     <article
                       key={resource.id}
+                      aria-label={`${resource.name} service card`}
                       className="group flex flex-col rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.045] to-white/[0.012] p-5 sm:p-6 transition duration-200 hover:-translate-y-0.5 hover:border-[#00ff9f]/35 hover:shadow-[0_12px_35px_rgba(0,255,159,0.06)]"
                     >
                       <div className="flex items-start justify-between gap-3">
