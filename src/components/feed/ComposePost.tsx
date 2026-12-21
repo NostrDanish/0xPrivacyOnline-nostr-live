@@ -7,7 +7,6 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
 import { genUserName } from '@/lib/genUserName';
-import { PRIVACY_HASHTAGS } from '@/lib/verifiedSources';
 import {
   Send, CheckCircle2, AlertTriangle, Hash, Shield, X,
 } from 'lucide-react';
