@@ -21,39 +21,6 @@ const heroToolIcons = [
 
 const quickTools = tools.slice(0, 6);
 
-const privacyPulseFeeds = [
-  {
-    title: 'Electronic Frontier Foundation',
-    url: 'https://www.eff.org/',
-    description: 'Defending digital privacy, free speech, and innovation',
-    icon: '\\u26A1',
-  },
-  {
-    title: 'PrivacyGuides.org',
-    url: 'https://www.privacyguides.org/',
-    description: 'Unbiased, community-driven privacy tool recommendations',
-    icon: '\\uD83D\\uDEE1\\uFE0F',
-  },
-  {
-    title: 'Tor Project Blog',
-    url: 'https://blog.torproject.org/',
-    description: 'Updates from the frontline of anonymous browsing',
-    icon: '\\uD83E\\uDDE5',
-  },
-  {
-    title: 'The Hated One (YouTube)',
-    url: 'https://www.youtube.com/@TheHatedOne',
-    description: 'Privacy deep dives and surveillance exposures',
-    icon: '\\uD83C\\uDFA5',
-  },
-  {
-    title: 'Monero Research Lab',
-    url: 'https://www.getmonero.org/resources/research-lab/',
-    description: 'Cutting-edge cryptographic privacy research',
-    icon: '\\uD83D\\uDD2C',
-  },
-];
-
 function TypingText({ text, className }: { text: string; className?: string }) {
   const [displayed, setDisplayed] = useState('');
   const [done, setDone] = useState(false);

@@ -2,9 +2,14 @@ import { useSeoMeta } from '@unhead/react';
 import {
   ArrowUpRight,
   BrainCircuit,
-  Send,
+  Bot,
+  Coins,
+  Mail,
   Server,
   ShieldCheck,
+  Smartphone,
+  TrendingUp,
+  Wallet,
 } from 'lucide-react';
 import { SiteLayout } from '@/components/layout/SiteLayout';
 import {
@@ -28,15 +33,45 @@ const resourceSections: {
   },
   {
     id: 'ai-models',
-    title: 'AI models & APIs',
-    description: 'Optional model access for experiments, applications, and agents.',
+    title: 'AI models, inference & coding plans',
+    description: 'Model APIs, routing gateways, inference, and coding-agent subscriptions.',
     Icon: BrainCircuit,
   },
   {
+    id: 'agent-tools',
+    title: 'Agent tools & data',
+    description: 'External APIs and data tools that can be used by coding and research agents.',
+    Icon: Bot,
+  },
+  {
     id: 'payments',
-    title: 'Telegram & payments',
-    description: 'Wallet and payment tooling for Telegram-based communities.',
-    Icon: Send,
+    title: 'Wallets & payments',
+    description: 'Telegram-native wallet and payment tooling.',
+    Icon: Wallet,
+  },
+  {
+    id: 'ton-defi',
+    title: 'TON DeFi & swaps',
+    description: 'Staking and decentralized token-swap interfaces. Review protocol and transaction risks.',
+    Icon: Coins,
+  },
+  {
+    id: 'trading',
+    title: 'Trading platforms',
+    description: 'Markets and trading applications. Leveraged products can result in rapid losses.',
+    Icon: TrendingUp,
+  },
+  {
+    id: 'telegram-apps',
+    title: 'Telegram apps & services',
+    description: 'Mini Apps and bots for phone-number products, advertising, games, and community services.',
+    Icon: Smartphone,
+  },
+  {
+    id: 'communications',
+    title: 'Email & communications',
+    description: 'Web3-linked email and messaging services.',
+    Icon: Mail,
   },
   {
     id: 'privacy-networking',
@@ -50,7 +85,7 @@ export default function Resources() {
   useSeoMeta({
     title: 'Infrastructure & Services - 0xPrivacy.online',
     description:
-      'Optional infrastructure, AI, Telegram payment, and privacy networking services relevant to the 0xPrivacy ecosystem.',
+      'Optional infrastructure, AI, agent, TON, Telegram, trading, communications, and privacy networking services relevant to the 0xPrivacy ecosystem.',
   });
 
   return (
@@ -65,9 +100,9 @@ export default function Resources() {
           </h1>
           <p className="text-sm text-white/45 max-w-2xl leading-relaxed">
             A practical directory of services related to running infrastructure,
-            building AI workflows, handling Telegram payments, and improving
-            network privacy. These providers are independent of 0xPrivacy and
-            none is required to use the site or its open-source projects.
+            building AI and agent workflows, using TON and Telegram apps, trading,
+            communications, and network privacy. These providers are independent
+            of 0xPrivacy and none is required to use the site or its open-source projects.
           </p>
         </div>
       </section>
@@ -160,9 +195,10 @@ export default function Resources() {
           <div className="mt-12 pt-6 border-t border-[#00ff9f]/5">
             <p className="text-[11px] text-white/25 leading-relaxed max-w-3xl">
               A listing is not a security review or a guarantee of reliability.
-              Check current pricing, service terms, jurisdiction, and privacy
-              documentation before choosing any provider. Always keep control of
-              your own accounts, keys, and backups.
+              Staking, token swaps, and leveraged trading carry financial risk,
+              including loss of funds. Check current pricing, service terms,
+              network, jurisdiction, and privacy documentation before choosing
+              any provider. Always keep control of your own accounts, keys, and backups.
             </p>
           </div>
         </div>
