@@ -11,7 +11,7 @@
 
 ## Optional services directory
 
-The `/resources` page lists optional third-party services relevant to infrastructure, AI model access, Telegram payments, and privacy networking.
+The `/resources` page lists 17 optional third-party services relevant to infrastructure, AI model access, TON wallets and payments, Telegram services, trading, communications, and privacy networking.
 
 The registry is maintained in [`src/data/affiliateResources.ts`](src/data/affiliateResources.ts). The page provides both a referral URL and a clean provider URL, with a disclosure shown before the links.
 

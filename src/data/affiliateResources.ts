@@ -107,6 +107,16 @@ export const affiliateResources: AffiliateResource[] = [
     actionLabel: 'Open xRocket',
   },
   {
+    id: 'hot-wallet',
+    name: 'Hot Wallet',
+    category: 'payments',
+    summary:
+      'A wallet service from HOT Labs for interacting with the TON ecosystem. Review the wallet security model, recovery options, supported networks, fees, and permissions before connecting or funding it.',
+    referralUrl: 'https://app.hot-labs.org/link?38639732uu',
+    directUrl: 'https://app.hot-labs.org/',
+    actionLabel: 'Open Hot Wallet',
+  },
+  {
     id: 'hipo',
     name: 'Hipo Finance',
     category: 'ton-defi',

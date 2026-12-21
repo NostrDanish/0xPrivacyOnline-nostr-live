@@ -15,6 +15,7 @@ These links are optional. They are not dependencies of 0xPrivacy, and a listing 
 | Atmo Router | Multi-model API routing for coding agents and apps | [Referral link](https://atmorouter.dev/?ref=ARABF0D2CC) | [Atmo Router](https://atmorouter.dev/) |
 | Z.ai GLM Coding Plan | GLM subscriptions for supported coding agents | [Referral link](https://z.ai/subscribe?ic=5WCO5YBIUN) | [Z.ai plans](https://z.ai/subscribe) |
 | Treg | Agent tools, data endpoints, and third-party API access | [Referral link](https://treg.to/?ref=danishcrypto-v742d) | [Treg](https://treg.to/) |
+| Hot Wallet | TON wallet access and ecosystem interactions; review security and recovery options before funding | [Referral link](https://app.hot-labs.org/link?38639732uu) | [Hot Wallet](https://app.hot-labs.org/) |
 | xRocket | Telegram Mini Apps, wallet flows, and community payments | [Invite link](https://t.me/xrocket/app?startapp=xjourney_invite_rwnr9JWZYxkjjP2) | [xRocket](https://t.me/xrocket/app) |
 | Hipo Finance | GRAM liquid staking and Hipo Club reward tools on TON | [Invite link](https://t.me/HipoFinanceBot/join?startapp=149087654) | [Hipo bot](https://t.me/HipoFinanceBot/join) |
 | Storm Trade | Perpetual trading on TON; leveraged products carry liquidation risk | [Referral link](https://app.storm.tg/?ref=4A9K2By8b3) | [Storm Trade](https://app.storm.tg/) |
@@ -40,6 +41,7 @@ The website uses this text from `referralDisclosure` in `src/data/affiliateResou
 - **RackNerd:** VPS provisioning, self-hosting, node, relay, crawler, and deployment documentation.
 - **Nano-GPT, PPQ.ai, Cheaper Inference, Atmo Router, and Z.ai:** AI model selection, inference APIs, model routing, coding-agent subscriptions, and agent-development guides.
 - **Treg:** Agent integrations, third-party data sources, and API-tooling guides. Explain that each underlying endpoint has its own provider, limits, and terms.
+- **Hot Wallet:** TON wallet onboarding and ecosystem guides. Explain custody/security and recovery considerations; never ask users to share seed phrases or private keys.
 - **xRocket:** Telegram bot, Mini App, wallet, and payment integration documentation.
 - **Hipo Finance:** TON GRAM liquid-staking walkthroughs. Do not promise fixed returns; explain hGRAM, HPO Club, and protocol/token risks.
 - **Storm Trade:** TON trading integrations or educational material. Clearly disclose leverage and liquidation risk; never encourage readers to trade beyond their risk tolerance.

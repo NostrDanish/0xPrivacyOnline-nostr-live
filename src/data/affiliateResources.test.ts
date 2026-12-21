@@ -12,6 +12,7 @@ describe('affiliate resource registry', () => {
       'nano-gpt': 'https://nano-gpt.com/r/AhJbKMxg',
       'ppq-ai': 'https://ppq.ai/invite/949880ca',
       xrocket: 'https://t.me/xrocket/app?startapp=xjourney_invite_rwnr9JWZYxkjjP2',
+      'hot-wallet': 'https://app.hot-labs.org/link?38639732uu',
       nym: 'https://nym.com/pricing?ref=aYPKAFmGpJi',
       hipo: 'https://t.me/HipoFinanceBot/join?startapp=149087654',
       degenphone: 'https://t.me/DegenPhoneTonBot/DegenPhones?startapp=ref-C8BF8E7F1B',

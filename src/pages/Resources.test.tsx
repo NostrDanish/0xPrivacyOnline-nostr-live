@@ -1,5 +1,5 @@
 import { fireEvent, render, screen, within } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import Resources from './Resources';
 
 vi.mock('@unhead/react', () => ({
@@ -14,8 +14,9 @@ describe('Resources directory', () => {
   it('renders the directory and all providers by default', () => {
     render(<Resources />);
     expect(screen.getByRole('heading', { name: /tools for the independent stack/i })).toBeInTheDocument();
-    expect(screen.getByText(/Showing 16 of 16 services/)).toBeInTheDocument();
+    expect(screen.getByText(/Showing 17 of 17 services/)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'RackNerd' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Hot Wallet' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Nym VPN' })).toBeInTheDocument();
   });
 
