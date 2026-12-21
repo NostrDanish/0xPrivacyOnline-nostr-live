@@ -22,12 +22,12 @@ const navLinks = [
   { path: '/', label: 'Home' },
   { path: '/feed', label: 'Live Feed' },
   { path: '/tools', label: 'Tools' },
+  { path: '/resources', label: 'Services' },
   { path: '/guides', label: 'Guides' },
   { path: '/vault', label: 'Mirror Vault' },
   { path: '/community', label: 'Community' },
   { path: '/manifesto', label: 'Manifesto' },
 ];
-
 // ─── Nostr Settings Dialog ───────────────────────────────────────────────────
 
 function NostrSettingsDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
